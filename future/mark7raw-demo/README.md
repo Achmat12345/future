@@ -4,7 +4,8 @@
 
 ## 🚀 Live Demo
 
-**Deployed URL**: https://mark7raw-demo.vercel.app
+**GitHub Pages**: https://achmat1234.github.io/ArmienStore/mark7raw-demo/
+**Vercel URL**: https://mark7raw-demo.vercel.app
 
 ## ✨ Demo Features
 
